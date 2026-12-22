@@ -54,8 +54,6 @@ wallet to your AI app and how to add money.
   the wallet (npm `shinjuku-shield`, command `shinjuku`). Setup guide,
   examples, docs, changelog, and the published hash of every wallet file.
 
-The other repositories here are forks of public x402 and AI-tool projects.
-
 ## Links
 
 - Website: [shinjukustaition.com](https://shinjukustaition.com)
