@@ -44,10 +44,10 @@ you and your AI go.
 
 ## Get started
 
-Setup is two lines in a terminal. Follow the steps in the
-[shinjuku-shield README](https://github.com/ShinjukuStaition/shinjuku-shield#get-started).
-It names the current version, adds the wallet to your AI app, and shows how
-to add money.
+Setup is one line in a terminal: copy the line for your system from [Install](https://github.com/ShinjukuStaition/shinjuku-shield#install).
+The stable version is on the [release page](https://github.com/ShinjukuStaition/shinjuku-shield/releases/latest).
+The [shinjuku-shield README](https://github.com/ShinjukuStaition/shinjuku-shield) also shows how to add the
+wallet to your AI app and how to add money.
 
 ## Our repositories
 
