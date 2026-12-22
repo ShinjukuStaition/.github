@@ -13,10 +13,8 @@ you and your AI go.
   wallet paid.
 - **Only you hold the keys.** The wallet makes your keys on your machine. We
   never hold them, and only your keys can spend your balance.
-- **Plain requests.** It works inside your AI app (Claude, Cursor) and in the
-  terminal. Ask "Add 1 USDC to my private balance." No SOL needed.
-- **Send tokens privately.** Sell a token for USDC and send the value on with
-  no link to the wallet that held it.
+- **Plain requests.** It works today in Claude Code and in a terminal. Ask
+  "Add 1 USDC to my private balance." No SOL needed.
 - **Private AI.** Ask an AI model and pay for each answer from your private
   balance. More is coming.
 - **Hide your internet address.** Turn on Tor in setup.
@@ -34,8 +32,9 @@ you and your AI go.
   standard x402 middleware at our facilitator.
 - **Self-custody.** Keys and proof tools run on your machine. Our relayer
   pays the network fees. No RPC, sign-up or API key needed.
-- **Tor.** With `--tor`, every request goes through Tor to our onion
-  service, so no server sees your IP address.
+- **Tor.** Setup asks if you want to use Tor (Enter = yes). With Tor, no
+  server sees your IP address. On Windows and on Linux x64 the wallet runs its
+  own Tor in the background.
 - **Two interfaces.** A local MCP server (stdio) for agent apps, and the
   `shinjuku` CLI for the terminal.
 - **Limits are public.** The
@@ -54,9 +53,6 @@ wallet to your AI app and how to add money.
 - [**shinjuku-shield**](https://github.com/ShinjukuStaition/shinjuku-shield):
   the wallet (npm `shinjuku-shield`, command `shinjuku`). Setup guide,
   examples, docs, changelog, and the published hash of every wallet file.
-- [**shinjuku-sak-plugin**](https://github.com/ShinjukuStaition/shinjuku-sak-plugin):
-  a Solana Agent Kit plugin, so an agent built with Solana Agent Kit pays
-  with the Shinjuku Shield wallet.
 
 The other repositories here are forks of public x402 and AI-tool projects.
 
